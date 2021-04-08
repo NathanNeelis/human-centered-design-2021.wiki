@@ -1,12 +1,14 @@
 ### Contents
-[Kennis maken]()  
-[Vragen closed captions]()  
-[Vragen podcasts]()  
-[Testen prototype closed captions]()  
-> [conclusie]()  
-[Testen prototype podcasts]()  
-> [conclusie]()  
-[Hoe nu verder]()  
+[Kennis maken](https://github.com/NathanNeelis/human-centered-design-2021/wiki/Kennismaking-&-testen#kennis-maken)  
+[Vragen closed captions](https://github.com/NathanNeelis/human-centered-design-2021/wiki/Kennismaking-&-testen#vragen-van-team-closed-captions)  
+[Vragen podcasts](https://github.com/NathanNeelis/human-centered-design-2021/wiki/Kennismaking-&-testen#vragen-van-team-podcasts)  
+[Testen](https://github.com/NathanNeelis/human-centered-design-2021/wiki/Kennismaking-&-testen#testen)  
+> [Testen prototype closed captions](https://github.com/NathanNeelis/human-centered-design-2021/wiki/Kennismaking-&-testen#testen-van-closed-captions)  
+> [conclusie](https://github.com/NathanNeelis/human-centered-design-2021/wiki/Kennismaking-&-testen#conclusie)  
+> [Testen prototype podcasts](https://github.com/NathanNeelis/human-centered-design-2021/wiki/Kennismaking-&-testen#testen-van-podcasts)  
+> [conclusie](https://github.com/NathanNeelis/human-centered-design-2021/wiki/Kennismaking-&-testen#conclusie-1)  
+  
+[Hoe nu verder](https://github.com/NathanNeelis/human-centered-design-2021/wiki/Kennismaking-&-testen#hoe-nu-verder)  
 
 
 ## Kennis maken
