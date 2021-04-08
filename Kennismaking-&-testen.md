@@ -24,15 +24,15 @@ Qua beperking zelf, maar ook qua situatie en voorkeuren.
 ### Vragen van team closed captions
 * Gebruik je ondersteunende software om iets te genereren?  
 _Er is wel software, maar die werkt nog niet zo goed. En al helemaal niet in het Nederlands_
-* Kun je laten zien hoe je filmpjes op YouTube kijkt?
+* Kun je laten zien hoe je filmpjes op YouTube kijkt?  
 _Darice gebruikt altijd captions in YouTube. Als die er niet zijn is het een 100% ontoegankelijk_
-* Is er op dit moment een voorbeeld waarin closed captions wel goed worden toegepast voor jou?
+* Is er op dit moment een voorbeeld waarin closed captions wel goed worden toegepast voor jou?  
 _Netflix. Bijna altijd ondertiteling. Laatst bij een NL film ontbrak deze._
-* Hoe kijk je naar het nieuws of hoe lees je het?
+* Hoe kijk je naar het nieuws of hoe lees je het?  
 _In het geval van nieuws: lezen. Liveblog bij corona persconferenties. Niet 1 nieuws bron maar meerdere, ze zijn subjectief, dus daardoor verschillende nieuws berichten lezen. Vertrouwen op nieuws mensen om dat letterlijk over te brengen wat bijv Rutte zegt._
-* Hoe ervaar je emotie in films?
+* Hoe ervaar je emotie in films?  
 _Ze houdt van de serie Friends. Script is heel belangrijk en ook het acteren omdat de rest van het geluid er niet is. Veel meer steun op het visuele._
-* Van welke browsers maakt zij vooral gebruik?
+* Van welke browsers maakt zij vooral gebruik?  
 _Meestal Firefox. Maar heeft meerdere browsers voor testen FED._
 
 ### Vragen van team Podcasts
