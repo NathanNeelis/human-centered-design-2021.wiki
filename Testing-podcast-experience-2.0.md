@@ -53,19 +53,37 @@ Dit verbaasde me wel een beetje, want ik had eigenlijk wel verwacht dat dit miss
 
 
 ### Andere key takeaways
-Stan's prototype:  
+**Stan's prototype:**  
 Ik wil even focussen op het toevoegen van emotie door kleur of emoticons wat Stan aan het testen was. Ik vond het namelijk heel interessant wat Darice daar over zei. Ze zei dat het belangrijk is dat deze emotie ook echt overeen komt met de werkelijkheid. Dus als je moet kiezen tussen emotie per woord, zin of alinea dan zou over het algemeen de voorkeur per zin zijn. Maar het belangrijkst is dat het overeenkomt met de werkelijkheid. Bijvoorbeeld als iemand heel verdrietig is, dan moet deze emotie getoont worden voor de duratie van deze emotie. Dat kan dus meerdere zinnen of alinea's zijn.   
   
-Sanne prototype:
+**Sanne prototype:**  
 Want ik heel tof vond in het prototype van Sanne, en Darice vond dat ook, is dat ze ook over de bijzaken heeft nagedacht. Zo heeft ze ook een dialoog box gemaakt voor het intro muziekje. En staat de informatie over de podcast ook weergeven. Zo gaf Darice ook aan dat ze het fijn vond dat erbij stond hoelang de podcast duurt.  
   
-Nathan B prototype:
+**Nathan B prototype:**  
 Nathan B heeft een beetje hetzelfde idee als mij, zal in de naam zitten misschien. Hij visualiseerde dat zinnen gehighlight worden op het moment dat ze worden opgelezen in de podcast. Zo laat je iemand echt de podcast real-time lezen. Leuk idee! Darice gaf ook aan dat ze zelf ook zoiets in gedachten had, dus volgens mij is Nathan B op de goede weg.  
 
-Ralf prototype:
+**Ralf prototype:**  
 Ralf had een heel bijzonder prototype waar hij mee aan het experimenteren was. Wat denk ik de belangrijkste feedback was die uit zijn test kwam is dat je heel goed moet nadenken over wat iemand mist. Dus in sommige voorbeelden van Ralf gaf hij in de ontertiteling weer wat je ziet op de afbeelding. En Darice maakte daar een punt van, want ze kan prima zien, maar ze mist het geluid. Dus de toevoeging voor haar moet zijn op basis van geluid. Deze feedback is misschien meer voor closed captions, maar ik vond het wel zo interresant dat ik het toch ook even in mijn key takeaways opneem. Want ook in mijn prototype moet ik juist iets maken omdat er geen geluid is, maar visueel dingen toevoegen kan wel. 
 
 ### Conclusie:
+Deze conclusie is voor de podcast ervaring.  
+Uit alle testen blijkt dat het een goed idee is om de podcast te simuleren. Zodat het niet een lap tekst is maar dat de tekst over tijd wordt ingeladen. Zo lijkt het alsof er real-time naar een podcast geluisterd word. Wat ik ook concludeer uit alle testen is dat het altijd lastig blijft een generiek emotie te tonen die voor iedereen hetzelfde is. Zowel met kleur als emoticons. Niet alle emoticons hebben dezelfde inpact op alle personen en zeker niet alle emoties hebben een vaste kleur.  
+Wat mij ook opviel tijdens de testen is dat Darice blij werd van de extra informatie, en niet alleen de transcriptie. Een podcast is immers meer dan alleen de dialogen. 
+
 
 ### Hoe nu verder?
-
+Een belangrijk punt is de leesbaarheid van lange transcripties. Ik wil iets maken wat goed te lezen is.
+Daarbij probeer ik interactiviteit aan toe te voegen zodat de gebruiker, Darice in dit geval, betrokken wordt bij een podcast. Zodat er ook een verschil zit tussen het lezen van een artikel en het lezen van een podcast. Dit probeer ik te doen met dialogen over tijd te laten zien. 
+Dit is hoever ik nu momenteel ook ben met mijn prototype.  
+  
+De vervolg stap is nu dat ik het de podcast soepel kan laten lezen. Nu zit er tussen elk bericht 5 seconden. Dit moet smooth worden. Kleine berichten korter, lange berichten kosten meer tijd om te lezen, dus daar zou langer tussen moeten zitten. Hoe ga ik dit doen?
+* Onderzoeken hoeveel tijd het kost om te lezen per woord/ karakter etc..
+* Functionaliteit inbouwen die de leestijd aanpast per grootte dialoog.
+* Proberen de scroll te verbeteren naar bovenkant nieuw dialoog  
+  
+Daarbij wil ik nog wat extra dingen toevoegen:
+* Extra podcast informatie; Sprekers, podcastduur, leesduur etc..
+* Sprekes iconen verbeteren, ook de animatie  
+  
+Ondertussen ben ik nog bezig met:
+* Kijken of ik een API kan vinden die een audiofile om kan zetten naar JSON formaat. Zodat er gewoon een podcast ge-upload kan worden en deze altijd mijn gemaakte ervaring geeft.
