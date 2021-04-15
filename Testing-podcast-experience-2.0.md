@@ -24,7 +24,7 @@ We hebben allemaal mooie prototypes gemaakt om te testen. Wat ik in mijn testver
 Het idee is dat je de dialogen ziet over tijd. Alsof je dit gelijktijdig aan het lezen bent terwijl de podcast afspeelt.  
 Hieronder zie je een afbeelding hoe de prototype werkt. Als je op `start podcast` klikt begint de podcast af te spelen. Op het moment zit er een delay in van 5 seconden voor ieder bericht. Hier heb ik nog geen slimme logica voor geschreven dat aan de hand van de grootte van het bericht hier een dynamische tijd aan zit verbonden.  
   
--- image --   
+![test1](https://user-images.githubusercontent.com/55492381/114868297-0a953b80-9df6-11eb-856b-5dd79d80e9bf.gif) 
   
 Van beide prototypes heeft deze de voorkeur van Darice. Het idee van dit prototype is een goed idee, ze gaf ook bij Nathan B aan, die een vergelijkbaar idee heeft, dat ze zoiets zelf ook in gedachten heeft. Maar ze had nog wel wat feedback op het functioneren van het prototype.
 * De animatie van het sprekers icoon mag iets minder, na een aantal keer word deze afleidend.
@@ -46,7 +46,7 @@ Dingen die mij opvielen tijdens het testen:
 ### Testen prototype 2: Interactie in dialoog  
 Nadat ik de vorige prototype in elkaar had gezet, was ik benieuwd hoe Darice het zou vinden als ze zelf kon bepalen wanneer de volgende dialogen te lezen zijn. Dit prototype laat de gebruiker op de spreker klikken op het moment dat het zijn beurt is voor het dialoog. Dus in het voorbeeld hieronder zie je dat je de spreker icoon van Vasilis een kleur heeft. Dit betekend dat het eerst volgende dialoog van hem is. Door op zijn icoon te klikken komt dit dialoog beschikbaar met een kleine delay. Deze delay zou het gevoel moeten geven alsof 'live' iets gebeurt. Je moet namelijk even wachten tot het dialoog verteld is.   
   
--- iamge --  
+![test2](https://user-images.githubusercontent.com/55492381/114868299-0a953b80-9df6-11eb-9310-2d1127da4fdc.gif)   
   
 Toen Darice dit concept uitprobeerde was ze er al snel overuit dat dit niet de voorkeur had. Dit vraagt teveel van de gebruiker.  
 Dit verbaasde me wel een beetje, want ik had eigenlijk wel verwacht dat dit misschien juist een goede optie zou zijn omdat je echt betrokken bent bij het dialoog en je zelf de snelheid kan bepalen. Maar wel heel interessant om te zien dat soms wat ik verwacht totaal niet fijn is voor iemand anders. Daarom testen we natuurlijk ook, en dat is ook het leuke van experimenteren.
@@ -55,15 +55,24 @@ Dit verbaasde me wel een beetje, want ik had eigenlijk wel verwacht dat dit miss
 ### Andere key takeaways
 **Stan's prototype:**  
 Ik wil even focussen op het toevoegen van emotie door kleur of emoticons wat Stan aan het testen was. Ik vond het namelijk heel interessant wat Darice daar over zei. Ze zei dat het belangrijk is dat deze emotie ook echt overeen komt met de werkelijkheid. Dus als je moet kiezen tussen emotie per woord, zin of alinea dan zou over het algemeen de voorkeur per zin zijn. Maar het belangrijkst is dat het overeenkomt met de werkelijkheid. Bijvoorbeeld als iemand heel verdrietig is, dan moet deze emotie getoont worden voor de duratie van deze emotie. Dat kan dus meerdere zinnen of alinea's zijn.   
-  
-**Sanne prototype:**  
-Want ik heel tof vond in het prototype van Sanne, en Darice vond dat ook, is dat ze ook over de bijzaken heeft nagedacht. Zo heeft ze ook een dialoog box gemaakt voor het intro muziekje. En staat de informatie over de podcast ook weergeven. Zo gaf Darice ook aan dat ze het fijn vond dat erbij stond hoelang de podcast duurt.  
-  
-**Nathan B prototype:**  
-Nathan B heeft een beetje hetzelfde idee als mij, zal in de naam zitten misschien. Hij visualiseerde dat zinnen gehighlight worden op het moment dat ze worden opgelezen in de podcast. Zo laat je iemand echt de podcast real-time lezen. Leuk idee! Darice gaf ook aan dat ze zelf ook zoiets in gedachten had, dus volgens mij is Nathan B op de goede weg.  
 
+![test-stan](https://user-images.githubusercontent.com/55492381/114868296-09fca500-9df6-11eb-9db2-28a6b5c1bdd7.gif)  
+    
+**Sanne prototype:**  
+Want ik heel tof vond in het prototype van Sanne, en Darice vond dat ook, is dat ze ook over de bijzaken heeft nagedacht. Zo heeft ze ook een dialoog box gemaakt voor het intro muziekje. En staat de informatie over de podcast ook weergeven. Zo gaf Darice ook aan dat ze het fijn vond dat erbij stond hoelang de podcast duurt.   
+  
+![test-sanne](https://user-images.githubusercontent.com/55492381/114868291-08cb7800-9df6-11eb-9f3a-1122ebbc55a8.gif)
+    
+**Nathan B prototype:**  
+Nathan B heeft een beetje hetzelfde idee als mij, zal in de naam zitten misschien. Hij visualiseerde dat zinnen gehighlight worden op het moment dat ze worden opgelezen in de podcast. Zo laat je iemand echt de podcast real-time lezen. Leuk idee! Darice gaf ook aan dat ze zelf ook zoiets in gedachten had, dus volgens mij is Nathan B op de goede weg.   
+  
+<img width="1334" alt="test-nathanB" src="https://user-images.githubusercontent.com/55492381/114868273-0406c400-9df6-11eb-83c7-5b7c39353482.png">
+  
 **Ralf prototype:**  
-Ralf had een heel bijzonder prototype waar hij mee aan het experimenteren was. Wat denk ik de belangrijkste feedback was die uit zijn test kwam is dat je heel goed moet nadenken over wat iemand mist. Dus in sommige voorbeelden van Ralf gaf hij in de ontertiteling weer wat je ziet op de afbeelding. En Darice maakte daar een punt van, want ze kan prima zien, maar ze mist het geluid. Dus de toevoeging voor haar moet zijn op basis van geluid. Deze feedback is misschien meer voor closed captions, maar ik vond het wel zo interresant dat ik het toch ook even in mijn key takeaways opneem. Want ook in mijn prototype moet ik juist iets maken omdat er geen geluid is, maar visueel dingen toevoegen kan wel. 
+Ralf had een heel bijzonder prototype waar hij mee aan het experimenteren was. Wat denk ik de belangrijkste feedback was die uit zijn test kwam is dat je heel goed moet nadenken over wat iemand mist. Dus in sommige voorbeelden van Ralf gaf hij in de ontertiteling weer wat je ziet op de afbeelding. En Darice maakte daar een punt van, want ze kan prima zien, maar ze mist het geluid. Dus de toevoeging voor haar moet zijn op basis van geluid. Deze feedback is misschien meer voor closed captions, maar ik vond het wel zo interresant dat ik het toch ook even in mijn key takeaways opneem. Want ook in mijn prototype moet ik juist iets maken omdat er geen geluid is, maar visueel dingen toevoegen kan wel.   
+  
+<img width="1187" alt="test-ralf" src="https://user-images.githubusercontent.com/55492381/114868280-06691e00-9df6-11eb-988a-afe30d206424.png">  
+  
 
 ### Conclusie:
 Deze conclusie is voor de podcast ervaring.  
