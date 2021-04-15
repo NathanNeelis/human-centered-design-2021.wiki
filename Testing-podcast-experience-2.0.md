@@ -11,6 +11,8 @@ Er zijn online mogelijkheden om audio om te zetten naar bijvoorbeeld text of zel
   
 > Update: Ik ben momenteel in gesprek met Amberscript om te kijken of er mogelijkheden zijn om toegang te krijgen tot de speech-to-text API.   
   
+> Update 2: Helaas niet mogelijk om een free trail te krijgen van de API. Mijn zoektocht gaat verder.  
+  
 2. Gelezen dialogen in andere styling
 In mijn hoofd ontstond het idee dat als je een dialoog gelezen heb, dat deze anders gestyled zou worden. Met deze manier zie je goed waar je bent gebleven als je bijvoorbeeld even een kop koffie tussendoor haalt of op een later tijdstip besluit verder te lezen. Deze techniek heb ik nog niet toegepast in het tweede prototype, misschien nog wel een idee voor de derde prototype.
 
