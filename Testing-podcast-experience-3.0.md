@@ -15,21 +15,21 @@ Even terug naar de opdracht: `in een transcriptie gaat natuurlijk nogal veel nua
   
 Nou dit wilde ik gaan testen. Maar hoe laat je nu een korte stilte zien? In mijn concept word de transcriptie per dialoog zichtbaar om de podcast te simuleren, maar als je dan een interval heb, is dat hetzelfde als de tijd dat iemand nog aan het spreken is tot het volgende dialoog. Met deze reden ben ik opzoek gegaan naar iets zichtbaars. Met deze eerste test wilde ik drie bolletjes animeren om iets 'wachtends' te weergeven.
 
--- gif --   
+![prot3_test1](https://user-images.githubusercontent.com/55492381/115698265-ba255d00-a364-11eb-9015-e33e4088efc2.gif)   
 
 De test verliep goed en ik kreeg goede feedback. Ik kreeg het idee dat het inderdaad wel goed was om de stiltes te laten zien om die extra context te geven. Maar ik kreeg daarbij ook als feedback dat drie geanimeerde bolletjes meer voelde alsof iemand aan het typen was. Dus het idee is goed, de uitvoering kan beter.
 
 #### Test 2 - testing the silence part 2
 Deze test had dezelfde insteek als de eerste test. Maar tijdens de college's wordt veel gesproken over `adding nonsense` en dit wilde ik hier testen. Als ik aan een stilte denk, dan denk ik hoe ze dat in films laten zien. Een iconische manier om een stilte te laten zien is volgens mij een thumble weed die voorbij komt. Ik ben opzoek gegaan naar een afbeelding van een thumble weed en deze wilde ik rollend door het scherm heen animeren. Helaas zat er een kleine bug in tijdens het testen, mogelijk door Safari, en bleef de thumble weed alleen draaien en verplaatste hij niet van locatie. In het voorbeeld hieronder is hij wel correct geanimeerd. 
 
--- gif --  
+![prot3_test2](https://user-images.githubusercontent.com/55492381/115698267-ba255d00-a364-11eb-828b-3747d7194b6e.gif)  
 
 Het toevoegen van nonsense sloeg goed aan bij Darice. Ze begreep wat ik ermee wilde simuleren, misschien ook wel door de eerste test, maar even goed vond ze het idee grappig. Wel gaf ze aan dat het een toevoeging moest zijn en dat er ook textueel moest staan wat er gebeurde. In dit geval een stilte. En dit kan je goed aangeven door het tussen astrixen te zetten en bijvoorbeeld in een monospace lettertype.
 
 #### Test 3 - Suprise
 In het begin van de podcast is Espen `suprised`. Zo zegt hij zelf. Nou is dit wel lastig om te horen, er is niet zoiets als een echt verbaasde toon, maar je kan er volgens mij wel vanuit gaan als iemand het zelf aangeeft. Ik wilde hier wat nuance aan toevoegen. En om deze podcast meer persoonlijk voor Darice te maken ben ik opzoek gegaan naar een friends gif. Met geluk kwam ik echt een goede gif tegen van Joey die heel suprised om het hoekje heen kijkt. Nu zal het waarschijnlijk moeilijk zijn om voor alle nuances een friends gif te vinden, maar het lijkt me wel een leuke persoonlijke toevoeging. 
 
--- gif --
+![prot3_test3](https://user-images.githubusercontent.com/55492381/115698270-babdf380-a364-11eb-8892-b26fb4f60453.gif)  
 
 Darice vond het voorbeeld leuk en gaf ook aan een fan te zijn van gifjes. Dit geeft mij waarschijnlijk meer mogelijkheid voor het gebruiken van gifjes buiten de friends collectie. De feedback die ik wil kreeg is dat het soms wel irritant kan zijn als de gifjes altijd blijven afspelen. Maar in deze test waren er niet veel dialogen en bleef het gifje staan. In de uiteindelijke demo hoop ik een iets grotere deel van de podcast te gebruiken waardoor texten ook buiten de view scrollen. 
 
@@ -37,7 +37,7 @@ Darice vond het voorbeeld leuk en gaf ook aan een fan te zijn van gifjes. Dit ge
 #### Test 4 - Hello speaker
 In de tweede test kreeg ik als feedback dat de iconen met de namen erin te druk geanimeerd waren en dat het misschien beter een equalizer kon zijn zodat ze kon zien wanneer iemand aan het praten was. Nu had ze deze feedback bij meerder mensen gegeven en verwachte ik al een aantal tests voor een equalizer. Maar wat Darice hier volgens mij duidelijk probeert te maken is dat ze graag wil zien als iemand aan het praten is, ze heeft zelf daar de oplossing van een equalizer voor. Maar je kan op meerder manier aangeven wanneer iemand aan het praten is. Dus met deze test probeerde ik een andere oplossing om aan te geven wie er op dat moment aan het woord was. Dit idee kwam 20 minuten voor de test in mij op, en moest ik even snel iets in elkaar draaien om het te simuleren. Het is dus niet helemaal perfect en ik heb alleen even een Vasilis icoon toegevoegd. Als je goed kijkt zie je dat zijn mond opent als er dialogen verschijnen. In mijn demo gaat hij alleen niet meer dicht, dus de animatie en timings moeten nog wel goed gemaakt worden.
 
--- gif --  
+![prot3_test4](https://user-images.githubusercontent.com/55492381/115698276-bbef2080-a364-11eb-9ee8-bdf2e81bf4fd.gif)   
   
 Darice begreep de bedoeling van het icoon dat deze geanimeerd zou moeten praten als die spreker aan het woord was. Ze vond het zelfs een heel goed idee, maar ziet wel in dat het niet 'zomaar' gemaakt is. Ze gaf aan dat het een leuke toevoeging is als ik het ook werkend zou krijgen.
 
@@ -45,7 +45,7 @@ Darice begreep de bedoeling van het icoon dat deze geanimeerd zou moeten praten 
 #### Extra feedback
 Darice geeft als tip dat mijn concept heel sterk zou zijn in combinatie met de testen van Stan. Hij liet de achtergrond van de tekst inkleuren aan de hand van de audio in de podcast. Hieronder een voorbeeld.  
   
--- gif --  
+![prot3_stan](https://user-images.githubusercontent.com/55492381/115698247-b4c81280-a364-11eb-9d35-7af7bf520529.gif)   
   
 
 ### Conclusie
